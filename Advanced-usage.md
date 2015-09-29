@@ -18,3 +18,12 @@ Given command returns list of filters.
 Filters string is created in format:
 
 > filter1=value1,value2;filter2=[10,23];filter3=value3,value4;..
+
+Each filter is delimited by ';'. Filters' names can be obtained by previous command. Filter value is set after sign '='. Values can be represented in two types:
+* list - values delimited by ',' (if there is one value, it doesn't need separator)
+* range - values written in format: [min,max], which represent range from min to max (it is indicated by '=[min,max]' in previous command).
+
+Example
+> price=[10,100];condition=new;state=3,6,10
+
+- it will choose positions with price between values 10 and 100, with condition new and states represented by values: 3,6,10 (can be read from previous command)
