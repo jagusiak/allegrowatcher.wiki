@@ -42,6 +42,15 @@ To list all queries run this command:
 
 `php allegro_watcher.php show`
 
+### Remove query
+
+To remove query run this command:
+
+`php allegro_watcher.php del query-id`
+
+where
+_query-id_ - identifier of query (explained earlier)
+
 ### Add subscriber
 
 To add subscription to given query, run query:
@@ -55,3 +64,22 @@ _query-id_ - identifier of query (explained earlier)
 You may add custom message to email by adding additional command parameter:
 
 `php allegro_watcher.php subscribe --message="Custom message" email-address query-id`
+
+### List all query subscription
+
+To list all subscription, run command:
+
+`php allegro_watcher.php emails query-id`
+
+where
+_query-id_ - identifier of query (explained earlier)
+
+## Remove subscription
+
+To remove subscription, please use command:
+
+`php allegro_watcher.php unsubscribe email-adress query-id`
+
+where
+_email-address_ - address where emails will be not sent
+_query-id_ - identifier of query (explained earlier)
