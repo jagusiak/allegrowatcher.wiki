@@ -1,6 +1,8 @@
 ## How to install
 
-To install allegro watcher, ensure that your have installed php in version 5.3 or grater.
+To install allegro watcher, ensure that your have:
+# installed php in version 5.3 or greater,
+# configured mail command.
 
 Please run this command (Unix systems):
 
