@@ -4,7 +4,7 @@ We suggest setting cron job with allegrowatcher to run periodic subscription.
 
 It can be done by command:
 
-`cronatb -e`
+`crontab -e`
 
 Please add line:
 
