@@ -17,3 +17,41 @@ Run command:
 You would need to change your allegro country (by default - it is polish). You can obtain possible country codes using command:
 
 `php allegro_watcher.php codes`
+
+Run command (to set country)
+
+`php allegro_watcher.php config code COUNTRY_CODE`
+
+**NOTE: Allegro doesn't have shop in many countries!**
+
+### Create allegro query
+
+To create allegro query run following command:
+
+`php allegro_watcher.php set "search" query-id`
+
+where:
+_search_ - query searched on allegro
+_query-id_ - identifies query (if you will leave it empty, it will assign integer default value)
+
+If you would run command `set` using existing _query-id_, previous query will be updated with new values.
+
+### List available queries
+
+To list all queries run this command:
+
+`php allegro_watcher.php show`
+
+### Add subscriber
+
+To add subscription to given query, run query:
+
+`php allegro_watcher.php subscribe email-address query-id`
+
+where
+_email-address_ - address where emails will be sent
+_query-id_ - identifier of query (explained earlier)
+
+You may add custom message to email by adding additional command parameter:
+
+`php allegro_watcher.php subscribe --message="Custom message" email-address query-id`
