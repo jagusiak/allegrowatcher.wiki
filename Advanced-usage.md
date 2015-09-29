@@ -32,3 +32,28 @@ it will choose positions with price between values 10 and 100, with condition ne
 
 To apply filters, use extended set command:
 
+`php allegro_watcher.php set --filters="filter-string" "search" query-id`
+
+where:
+_filter-string_ - filter string (explained in previous section)
+_search_ - query searched on allegro
+_query-id_ - identifies query (if you will leave it empty, it will assign integer default value)
+
+
+### Category filter
+
+To use category filter, please add line 
+> category=CATEGORY-ID
+
+CATEGORY-ID can be obtained by running command:
+
+`php allegro_watcher.php categories`
+
+It will return list of id and related categories.
+We suggest storing its output (command is really slow):
+
+`php allegro_watcher.php categories > categories.txt`
+
+To find category id, you may grep created file"
+
+`grep CATEGORY-NAME categories.txt`
