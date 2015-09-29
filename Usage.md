@@ -74,7 +74,7 @@ To list all subscription, run command:
 where
 _query-id_ - identifier of query (explained earlier)
 
-## Remove subscription
+### Remove subscription
 
 To remove subscription, please use command:
 
@@ -83,3 +83,18 @@ To remove subscription, please use command:
 where
 _email-address_ - address where emails will be not sent
 _query-id_ - identifier of query (explained earlier)
+
+### Running queries
+
+To execute query, run command:
+
+`php allegro_watcher.php run query-id`
+
+where
+_query-id_ - identifier of query (explained earlier)
+
+This operation will send email with new position on allegro (determined by query). Running it again, will only send information only with new position (added after previous run).
+
+To run all queries, use shorter command:
+
+`php allegro_watcher.php run`
