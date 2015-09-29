@@ -15,7 +15,7 @@ Given command returns list of filters.
 
 ## Creating filter string
 
-Filters string is created in format:
+Filter string is created in format:
 
 > filter1=value1,value2;filter2=[10,23];filter3=value3,value4;..
 
@@ -26,4 +26,9 @@ Each filter is delimited by ';'. Filters' names can be obtained by previous comm
 Example
 > price=[10,100];condition=new;state=3,6,10
 
-- it will choose positions with price between values 10 and 100, with condition new and states represented by values: 3,6,10 (can be read from previous command)
+it will choose positions with price between values 10 and 100, with condition new and states represented by values: 3,6,10 (can be read from previous command)
+
+### Apply filters
+
+To apply filters, use extended set command:
+
